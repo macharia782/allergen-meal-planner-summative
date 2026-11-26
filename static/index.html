@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title> SafePlace | Allergen & Nutrition Meal Planner</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="hero">
+        <h1>SafePlate</h1>
+        <p>Search safe, allergen-free means with clear nutrition facts and severity guidance.</p>
+    </header>
+
+    <main>
+        <!-- Search and Allergen Filter Form -->
+        <section class="card search-panel">
+            <form id="search-form">
+                <div class="form-row">
+                    <input type="text" id="query-input" placeholder="Search ingredient or meal (e.g., chicken, pasta, oats)..." required/>
+                    <select id="select-diet" arial-label="Dietary Choice">
+                        <option value="">Any Diet</option>
+                        <option value="gluten free">Gluten Free(Celiac Safe)</option>
+                        <option value="vegan">Vegan</option>
+                        <option value="vegeterian">Vegeterian</option>
+                    </select>
+                    <button type="submit" id="search-btn">Find Meals</button>
+                </div>
+                <fieldset class="allergen-box">
+                    <legend>Extend Common Allergens:</legend>
+                    <label><input type="checkbox" name="allergen" value="peanut"/>Peanut</label>
+                    <label><input type="checkbox" name="allergen" value="tree nut"/>Tree Nut</label>
+                    <label><input type="checkbox" name="allergen" value="dairy"/>Dairy</label>
+                    <label><input type="checkbox" name="allergen" value="egg"/>Egg</label>
+                    <label><input type="checkbox" name="allergen" value="gluten"/>Gluten</label>
+                    <label><input type="checkbox" name="allergen" value="wheat"/>Wheat</label>
+                    <label><input type="checkbox" name="allergen" value="soy"/>Soy</label>
+                    <label><input type="checkbox" name="allergen" value="shellfish"/>Shellfish</label>
+                    <label><input type="checkbox" name="allergen" value="seafood"/>Seafood</label>
+                    <label><input type="checkbox" name="allergen" value="sesame"/>Sesame</label>
+                </fieldset>
+                <div class="form-row">
+                    <input type="text" id="exclude-input" placeholder="Uncommon allergies to exclude (comma-separated, e.g., garlic, kiwi, avocado)"/>
+                </div>
+            </form>
+        </section>
+
+        <!-- Status/Error Message Banner -->
+         <div id="status-message" class="status-banner hidden" role="alert"></div>
+
+        <!-- Sort and Filter Toolbar -->
+         <section id="toolbar" class="toolbar hidden">
+            <input type="text" id="local-filter" placeholder="Filter loaded recipes by title...">
+            <select id="sort-select" aria-label="Sort recipes">
+                <option value="default">Sort: Relevance</option>
+                <option value="calories-asc">Lowest Calories</option>
+                <option value="protein-desc">Highest Protein</option>
+                <option value="time-asc">Fastest Prep Time</option>
+            </select>
+         </section>
+
+         <!-- Recipe Results -->
+         <section id="recipes-grid" class="grid"></section>
+
+         <!-- Allergen and Severity Education Guide -->
+         <section class="guide-section">
+            <h2>Allergen and Intolerance Severity Guide</h2>
+            <p class="section-sub">Understand reaction risks and click any allergen to exclude it from you meal search.</p>
+            <div id="guide-grid" class="grid"></div>
+         </section>
+
+    </main>
+    <script src="/static/app.js"></script>
+</body>
+</html>
