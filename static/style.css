@@ -101,8 +101,73 @@ button:hover {
     font-weight: 500;
 }
 
+.status-banner.error {
+    background-color: #ffe3e3;
+    color: #9b1c1c;
+    border: 1px solid #f8b4b4;
+}
+
+.status-banner.info {
+    background-color: #e6fffa;
+    color: #234e52;
+    border: 1px solid #81e6d9;
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.recipe-card h3{
+    font-size: 1.03rem;
+    margin-bottom: 0.5rem;
+}
+
+.meta-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.75rem;
+}
+
+.badge {
+    background: #e9f5db;
+    color: #1b4332;
+    padding: 0.2rem 0.55rem;
+    border-radius: 1000px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.badge.severe {
+    background: #ffe3e3;
+    color: #9b1c1c;
+}
+
+.badge.autoimmune {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.badge.moderate {
+    background: #e0f2fe;
+    color: #075985;
+}
+
+
 .hidden {
     display: none;
+}
+
+.recipe-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    color: #2d6a4f;
+    font-weight: 600;
+    text-decoration: none;
 }
 
 .toolbar {
@@ -123,6 +188,12 @@ button:hover {
     margin-top: 2.5rem;
     padding-top: 1.5rem;
     border-top: 2px solid #d9e2ec;
+}
+
+.guide-card p {
+    font-size: 0.9rem;
+    margin: 0.5rem 0 0.85rem;
+    color: #3e4c59;
 }
 
 .section-sub {
