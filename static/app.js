@@ -122,7 +122,7 @@ async function handleSearch(event) {
     const params = new URLSearchParams({
         query,
         diet,
-        intolerance: checkedAllergens.join(","),
+        intolerances: checkedAllergens.join(","),
         excludeIngredients: customExclude
     });
 
