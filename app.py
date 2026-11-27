@@ -12,7 +12,7 @@ SPOONACULAR_URL = "https://api.spoonacular.com/recipes/complexSearch"
 def extract_nutrient(nutrients, target_name):
     for item in nutrients:
         if item.get("name", "").lower() == target_name.lower():
-            return item.get("amount, 0")
+            return item.get("amount", 0)
     return 0
 
 @app.route("/")

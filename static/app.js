@@ -31,7 +31,7 @@ const ALLERGEN_GUIDE = [
         name: "Egg",
         value: "egg",
         level: "Moderate Allergy",
-        badge: "moderate",
+        badgeClass: "moderate",
         info: "Reaction to proteins in egg whites or yolks. Found in mayonnaise, fresh pasta, meringue, and pastry glazes."
     }
 ];
@@ -46,7 +46,7 @@ function renderAllergenGuide() {
             <span class="badge ${item.badgeClass}">${item.level}</span>
             <p>${item.info}</p>
             <button type="button" onclick="applyAllergenFilter('${item.value}')">Exclude From Search</button>
-        <article>
+        </article>
     `).join("");
 }
 
@@ -68,7 +68,7 @@ function showStatus(message, type = "info") {
 
 function hideStatus() {
     const banner = document.getElementById("status-message");
-    banner.className = "ststus-banner hidden";
+    banner.className = "status-banner hidden";
 }
 
 function renderRecipes() {
@@ -76,7 +76,7 @@ function renderRecipes() {
     const filterText = document.getElementById("local-filter").value.trim().toLowerCase();
     const sortBy = document.getElementById("sort-select").value;
 
-    let filtered = currentRecipes.filter((recipes) =>
+    let filtered = currentRecipes.filter((recipe) =>
         recipe.title.toLowerCase().includes(filterText)
     );
 
@@ -140,7 +140,7 @@ async function handleSearch(event) {
         currentRecipes = data.recipes || [];
         if (currentRecipes.length === 0) {
             document.getElementById("toolbar").classList.add("hidden");
-            showStatus("No safe recipes found matching all your excusions.", "error");
+            showStatus("No safe recipes found matching all your exclusions.", "error");
             return;
         }
 
