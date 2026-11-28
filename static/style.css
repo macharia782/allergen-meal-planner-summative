@@ -6,7 +6,7 @@
 
 body {
     font-family: system-ui, sans-serif;
-    background-color: #f4f7f6;
+    background-color: #f6dec1;
     color: #1f2933;
     line-height: 1.5;
 }
@@ -76,7 +76,7 @@ button:hover {
     gap: 0.85rem;
     padding: 0.75rem 1rem;
     margin-bottom: 1rem;
-    border: 1px solid #d9e2ec;
+    border: 1px solid #ffffff;
     border-radius: 6px;
 }
 
@@ -98,8 +98,6 @@ button:hover {
     margin-top: 0.75rem;
     padding: 0.75rem 1rem 0.75rem 1.15rem;
     background-color: #fffbeb;
-    border-left: 4px solid #d97706;
-    border-radius: 6px;
     font-size: 0.85rem;
     line-height: 1.5;
     color: #78350f;
@@ -198,7 +196,7 @@ button:hover {
 .guide-section {
     margin-top: 2.5rem;
     padding-top: 1.5rem;
-    border-top: 2px solid #d9e2ec;
+    border-top: 2px solid #ffffff;
 }
 
 .guide-card p {
@@ -213,13 +211,30 @@ button:hover {
 }
 
 .site-footer {
-    max-width: 1050px;
-    margin: 2rem auto 1.5rem;
-    padding: 1.25rem 1rem 0;
-    border-top: 1px solid #d9e2ec;
+    margin-top: 2.5rem;
+    border-top: 1px solid #ffffff;
     text-align: center;
     font-size: 0.85rem;
     color: #52606d;
+}
+
+.site-footer > p:first-child {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 1.25rem 1rem;
+}
+
+.site-footer .attribution {
+    background-color: #1b4332;
+    color: #ffffff;
+    padding: 0.85rem 1rem;
+    font-size: 0.85rem;
+}
+
+.site-footer .attribution a {
+    color: #d97706;
+    font-weight: 600;
+    text-decoration: none;
 }
 
 @media (max-width: 600px) {
